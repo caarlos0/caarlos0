@@ -22,8 +22,8 @@ Many thanks everyone! 🙏
 #### ⛏️ What I've been working on
 
 - [caarlos0/dotfiles](https://github.com/caarlos0/dotfiles)
-- [caarlos0/copilot](https://github.com/caarlos0/copilot)
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
+- [caarlos0/copilot](https://github.com/caarlos0/copilot)
 
 #### 📚 Books I'm reading
 - **[Jiu-Jitsu University](https://www.goodreads.com/book/show/5055380-jiu-jitsu-university)** by _Saulo Ribeiro_
@@ -38,4 +38,4 @@ as well.
 #### 📄 Latest blog posts
 - [Old man goes to a Jiu Jitsu tournament](https://carlosbecker.com/posts/bjj-comp/) (3 months ago)
 - [Still doing less, for her](https://carlosbecker.com/posts/lesser/) (4 months ago)
-- [GoReleaser announcements are moving](https://carlosbecker.com/posts/goreleaser-announcements/) (4 months ago)
+- [GoReleaser announcements are moving](https://carlosbecker.com/posts/goreleaser-announcements/) (5 months ago)
