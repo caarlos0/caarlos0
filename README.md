@@ -12,18 +12,18 @@ I'm [Carlos](https://caarlos0.dev), I write and operate software for a living.
 
 
 #### ❤️ Recent Sponsors
+- [BlogSEO](https://github.com/BlogSEO-io)
 - [Arkadius Jonczek](https://github.com/arkadiusjonczek)
 - [Christopher Butler](https://github.com/techsaint)
 - [Weston Schmidt](https://github.com/schmidtw)
-- [Comet](https://github.com/comet-ml)
 
 Many thanks everyone! 🙏
 
 #### ⛏️ What I've been working on
 
-- [caarlos0/dotfiles](https://github.com/caarlos0/dotfiles)
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
+- [caarlos0/hevy](https://github.com/caarlos0/hevy)
 - [caarlos0/copilot](https://github.com/caarlos0/copilot)
-- [caarlos0/prowl](https://github.com/caarlos0/prowl)
 
 #### 📚 Books I'm reading
 - **[Jiu-Jitsu University](https://www.goodreads.com/book/show/5055380-jiu-jitsu-university)** by _Saulo Ribeiro_
