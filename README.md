@@ -23,7 +23,7 @@ Many thanks everyone! 🙏
 
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
 - [caarlos0/copilot](https://github.com/caarlos0/copilot)
-- [goreleaser/nfpm](https://github.com/goreleaser/nfpm)
+- [caarlos0/prowl](https://github.com/caarlos0/prowl)
 
 #### 📚 Books I'm reading
 - **[Jiu-Jitsu University](https://www.goodreads.com/book/show/5055380-jiu-jitsu-university)** by _Saulo Ribeiro_
