@@ -3,12 +3,12 @@
 I'm [Carlos](https://caarlos0.dev), I write and operate software for a living.
 
 #### 👨‍💻 Repositories I created recently
+- **[caarlos0/mcr-law-lean](https://github.com/caarlos0/mcr-law-lean)** - Lean 4 formal verification of municipal laws in Marechal Cândido Rondon, PR, Brazil
 - **[caarlos0/copilot](https://github.com/caarlos0/copilot)** - Personal GitHub Copilot agents and reusable skills, packaged as installable plugins.
 - **[caarlos0/solarman-matter](https://github.com/caarlos0/solarman-matter)** - Matter bridge for a Solarman-compatible logger
 - **[caarlos0/copel](https://github.com/caarlos0/copel)** - Unofficial Copel client
 - **[caarlos0/matter-tuya](https://github.com/caarlos0/matter-tuya)** - Matter bridge for Tuya devices
 - **[caarlos0/simple-proxy](https://github.com/caarlos0/simple-proxy)** - Simple HTTP proxy that follows a blocklist.txt
-- **[caarlos0/bjj-journey](https://github.com/caarlos0/bjj-journey)** - Your BJJ Journey
 
 
 #### ❤️ Recent Sponsors
@@ -21,8 +21,8 @@ Many thanks everyone! 🙏
 
 #### ⛏️ What I've been working on
 
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
 - [caarlos0/copilot](https://github.com/caarlos0/copilot)
+- [caarlos0/mcr-law-lean](https://github.com/caarlos0/mcr-law-lean)
 - [caarlos0/prowl](https://github.com/caarlos0/prowl)
 
 #### 📚 Books I'm reading
