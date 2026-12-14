@@ -3,7 +3,7 @@
 I'm [Carlos](https://caarlos0.dev), I write and operate software for a living.
 
 #### 👨‍💻 Repositories I created recently
-- **[caarlos0/mcr-law-lean](https://github.com/caarlos0/mcr-law-lean)** - Lean 4 formal verification of municipal laws in Marechal Cândido Rondon, PR, Brazil
+- **[caarlos0/lean-brlaw](https://github.com/caarlos0/lean-brlaw)** - Formal verification of Brazilian municipal legislation in Lean 4
 - **[caarlos0/copilot](https://github.com/caarlos0/copilot)** - Personal GitHub Copilot agents and reusable skills, packaged as installable plugins.
 - **[caarlos0/solarman-matter](https://github.com/caarlos0/solarman-matter)** - Matter bridge for a Solarman-compatible logger
 - **[caarlos0/copel](https://github.com/caarlos0/copel)** - Unofficial Copel client
@@ -21,9 +21,9 @@ Many thanks everyone! 🙏
 
 #### ⛏️ What I've been working on
 
+- [caarlos0/lean-brlaw](https://github.com/caarlos0/lean-brlaw)
 - [goreleaser/nfpm](https://github.com/goreleaser/nfpm)
 - [caarlos0/copilot](https://github.com/caarlos0/copilot)
-- [caarlos0/dotfiles](https://github.com/caarlos0/dotfiles)
 
 #### 📚 Books I'm reading
 - **[Jiu-Jitsu University](https://www.goodreads.com/book/show/5055380-jiu-jitsu-university)** by _Saulo Ribeiro_
