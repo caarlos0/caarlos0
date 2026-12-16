@@ -36,6 +36,6 @@ and my [Goodreads](https://www.goodreads.com/user/show/51005066-carlos-becker)
 as well.
 
 #### 📄 Latest blog posts
+- [Verifying municipal laws with Lean](https://carlosbecker.com/posts/lean-brlaw/) (1 day ago)
 - [Old man goes to a Jiu Jitsu tournament](https://carlosbecker.com/posts/bjj-comp/) (4 months ago)
 - [Still doing less, for her](https://carlosbecker.com/posts/lesser/) (5 months ago)
-- [GoReleaser announcements are moving](https://carlosbecker.com/posts/goreleaser-announcements/) (5 months ago)
