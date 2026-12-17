@@ -23,7 +23,7 @@ Many thanks everyone! 🙏
 
 - [caarlos0/lean-brlaw](https://github.com/caarlos0/lean-brlaw)
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
-- [goreleaser/nfpm](https://github.com/goreleaser/nfpm)
+- [caarlos0/copilot](https://github.com/caarlos0/copilot)
 
 #### 📚 Books I'm reading
 - **[Jiu-Jitsu University](https://www.goodreads.com/book/show/5055380-jiu-jitsu-university)** by _Saulo Ribeiro_
@@ -36,6 +36,6 @@ and my [Goodreads](https://www.goodreads.com/user/show/51005066-carlos-becker)
 as well.
 
 #### 📄 Latest blog posts
-- [Verifying municipal laws with Lean](https://carlosbecker.com/posts/lean-brlaw/) (1 day ago)
+- [Verifying municipal laws with Lean](https://carlosbecker.com/posts/lean-brlaw/) (2 days ago)
 - [Old man goes to a Jiu Jitsu tournament](https://carlosbecker.com/posts/bjj-comp/) (4 months ago)
 - [Still doing less, for her](https://carlosbecker.com/posts/lesser/) (5 months ago)
