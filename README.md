@@ -21,8 +21,8 @@ Many thanks everyone! 🙏
 
 #### ⛏️ What I've been working on
 
-- [caarlos0/temsinal](https://github.com/caarlos0/temsinal)
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
+- [caarlos0/temsinal](https://github.com/caarlos0/temsinal)
 - [caarlos0/copilot](https://github.com/caarlos0/copilot)
 
 #### 📚 Books I'm reading
